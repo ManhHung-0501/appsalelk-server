@@ -1,0 +1,5 @@
+# Thư mục chứa các thư viện đã cài đặt (rất nặng)
+node_modules/
+
+# File chứa các thông tin bí mật (mật khẩu CSDL)
+.env
